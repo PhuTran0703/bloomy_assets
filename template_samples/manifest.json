@@ -104,6 +104,54 @@
    "hash": "30f6beaf8f46"
   },
   {
+   "path": "booth/booth_faces/booth_booth_faces_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "cebec2c49c00"
+  },
+  {
+   "path": "booth/booth_faces/booth_booth_faces_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "ea4104296900"
+  },
+  {
+   "path": "booth/booth_faces/booth_booth_faces_3.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "f5097b74e89d"
+  },
+  {
+   "path": "booth/booth_faces/booth_booth_faces_4.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "632edbf1c1ef"
+  },
+  {
+   "path": "booth/bw_daily/booth_bw_daily_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "20eb4052dc8e"
+  },
+  {
+   "path": "booth/bw_daily/booth_bw_daily_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "8099ff7c54bd"
+  },
+  {
+   "path": "booth/bw_daily/booth_bw_daily_3.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "42f3b5655d15"
+  },
+  {
+   "path": "booth/bw_daily/booth_bw_daily_4.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "e2409da0021b"
+  },
+  {
    "path": "booth/christmas_booth/booth_christmas_booth_1.jpg",
    "w": 576,
    "h": 1024,
@@ -150,6 +198,12 @@
    "w": 576,
    "h": 1024,
    "hash": "9d58b8b7fdee"
+  },
+  {
+   "path": "booth/film_strip/booth_film_strip_3.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "2027a8c3c15c"
   },
   {
    "path": "booth/four_grid/booth_four_grid_1.jpg",
@@ -408,6 +462,12 @@
    "w": 576,
    "h": 1024,
    "hash": "44d63ceb7555"
+  },
+  {
+   "path": "booth/two_frames_love/booth_two_frames_love_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "2419ccdc57d9"
   },
   {
    "path": "booth/two_frames_love/booth_two_frames_love_2.jpg",
