@@ -878,6 +878,222 @@
    "hash": "0b9231147ac0"
   },
   {
+   "path": "double/double_circle/double_circle_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "5d33e685119a"
+  },
+  {
+   "path": "double/double_circle/double_circle_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "4504c6341350"
+  },
+  {
+   "path": "double/double_color_bias/double_color_bias_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "be96aaeff9e1"
+  },
+  {
+   "path": "double/double_color_bias/double_color_bias_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "0ff656f17d62"
+  },
+  {
+   "path": "double/double_dream/double_dream_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "4e651237745a"
+  },
+  {
+   "path": "double/double_dream/double_dream_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "a0425c57eb9e"
+  },
+  {
+   "path": "double/double_film/double_film_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "626755343bbf"
+  },
+  {
+   "path": "double/double_film/double_film_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "d74cf2ff8c0b"
+  },
+  {
+   "path": "double/double_film_polaroid/double_film_polaroid_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "5111dfee08ea"
+  },
+  {
+   "path": "double/double_film_polaroid/double_film_polaroid_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "dd7bcba427b9"
+  },
+  {
+   "path": "double/double_filter_trend/double_filter_trend_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "e5620a7fc64a"
+  },
+  {
+   "path": "double/double_filter_trend/double_filter_trend_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "9bb21c7b3cdc"
+  },
+  {
+   "path": "double/double_golden/double_golden_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "4a8b7ab3a7ea"
+  },
+  {
+   "path": "double/double_golden/double_golden_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "63bfcba00cd7"
+  },
+  {
+   "path": "double/double_heart/double_heart_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "ca3b280693d1"
+  },
+  {
+   "path": "double/double_heart/double_heart_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "8f2109c0b9cb"
+  },
+  {
+   "path": "double/double_mood/double_mood_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "930eb58a2255"
+  },
+  {
+   "path": "double/double_mood/double_mood_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "c6e23e465a9b"
+  },
+  {
+   "path": "double/double_normal/double_normal_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "18a159fb28c4"
+  },
+  {
+   "path": "double/double_normal/double_normal_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "e42c13ab036b"
+  },
+  {
+   "path": "double/double_offset/double_offset_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "6adc18491c70"
+  },
+  {
+   "path": "double/double_offset/double_offset_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "233d0402c36a"
+  },
+  {
+   "path": "double/double_palm/double_palm_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "d246307f0a34"
+  },
+  {
+   "path": "double/double_palm/double_palm_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "561b6a3197ea"
+  },
+  {
+   "path": "double/double_polaroid/double_polaroid_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "e1669af00161"
+  },
+  {
+   "path": "double/double_polaroid/double_polaroid_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "3bcba25d137f"
+  },
+  {
+   "path": "double/double_purple/double_purple_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "b01d27d739d8"
+  },
+  {
+   "path": "double/double_purple/double_purple_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "14ba0abfe0fc"
+  },
+  {
+   "path": "double/double_red_leaf/double_red_leaf_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "c8fed0f3b446"
+  },
+  {
+   "path": "double/double_red_leaf/double_red_leaf_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "00dd0935671d"
+  },
+  {
+   "path": "double/double_soft_focus/double_soft_focus_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "98ebc4b8b802"
+  },
+  {
+   "path": "double/double_soft_focus/double_soft_focus_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "cb5bf2485901"
+  },
+  {
+   "path": "double/double_trend/double_trend_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "8ebed4f5693c"
+  },
+  {
+   "path": "double/double_trend/double_trend_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "2ad1ae0d9338"
+  },
+  {
+   "path": "double/double_vintage/double_vintage_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "7db65fb89214"
+  },
+  {
+   "path": "double/double_vintage/double_vintage_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "6609223fe5a2"
+  },
+  {
    "path": "effects/effects_1.jpg",
    "w": 576,
    "h": 1024,
