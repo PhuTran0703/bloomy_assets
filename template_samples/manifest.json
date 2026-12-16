@@ -1688,6 +1688,246 @@
    "hash": "6609223fe5a2"
   },
   {
+   "path": "dual/dual_before_after/dual_before_after_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "941ecb3a748b"
+  },
+  {
+   "path": "dual/dual_before_after/dual_before_after_2.jpg",
+   "w": 2196,
+   "h": 1984,
+   "hash": "f2551a95dd97"
+  },
+  {
+   "path": "dual/dual_circle/dual_circle_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "298ab49121c7"
+  },
+  {
+   "path": "dual/dual_circle/dual_circle_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "556553ca96e2"
+  },
+  {
+   "path": "dual/dual_day_night/dual_day_night_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "16c449e8ef2f"
+  },
+  {
+   "path": "dual/dual_day_night/dual_day_night_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "c98f6770e8a3"
+  },
+  {
+   "path": "dual/dual_diary/dual_diary_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "91189ed3aed7"
+  },
+  {
+   "path": "dual/dual_diary/dual_diary_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "7fa7f614787d"
+  },
+  {
+   "path": "dual/dual_dreamy/dual_dreamy_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "d22d70db909c"
+  },
+  {
+   "path": "dual/dual_dreamy/dual_dreamy_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "deab1087f984"
+  },
+  {
+   "path": "dual/dual_film/dual_film_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "93044806d7f5"
+  },
+  {
+   "path": "dual/dual_film/dual_film_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "9105116c756e"
+  },
+  {
+   "path": "dual/dual_halves/dual_halves_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "55a03d899c0f"
+  },
+  {
+   "path": "dual/dual_halves/dual_halves_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "5cfe9fe28623"
+  },
+  {
+   "path": "dual/dual_heart/dual_heart_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "802fa6f6f2d0"
+  },
+  {
+   "path": "dual/dual_heart/dual_heart_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "b835c843127a"
+  },
+  {
+   "path": "dual/dual_leaf/dual_leaf_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "1322196b7e6c"
+  },
+  {
+   "path": "dual/dual_leaf/dual_leaf_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "a8f2a6da714f"
+  },
+  {
+   "path": "dual/dual_mint_stamps/dual_mint_stamps_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "63bd3a896604"
+  },
+  {
+   "path": "dual/dual_mint_stamps/dual_mint_stamps_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "740cccd47a49"
+  },
+  {
+   "path": "dual/dual_picnic/dual_picnic_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "818cbd2a7185"
+  },
+  {
+   "path": "dual/dual_picnic/dual_picnic_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "43d1174a155e"
+  },
+  {
+   "path": "dual/dual_pixel/dual_pixel_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "a666d77dc51c"
+  },
+  {
+   "path": "dual/dual_pixel/dual_pixel_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "854b93c02b65"
+  },
+  {
+   "path": "dual/dual_polaroids/dual_polaroids_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "4f9fc674791a"
+  },
+  {
+   "path": "dual/dual_polaroids/dual_polaroids_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "c09d20cd9bef"
+  },
+  {
+   "path": "dual/dual_postcard/dual_postcard_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "1e3ac33d14ea"
+  },
+  {
+   "path": "dual/dual_postcard/dual_postcard_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "6ec3308c1dbd"
+  },
+  {
+   "path": "dual/dual_side_strip/dual_side_strip_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "813cb0c1946d"
+  },
+  {
+   "path": "dual/dual_side_strip/dual_side_strip_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "2ad86c336dbf"
+  },
+  {
+   "path": "dual/dual_stamp_shore/dual_stamp_shore_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "b658c747eaa6"
+  },
+  {
+   "path": "dual/dual_stamp_shore/dual_stamp_shore_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "c7b46071d45b"
+  },
+  {
+   "path": "dual/dual_sunset/dual_sunset_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "827a34f1fedd"
+  },
+  {
+   "path": "dual/dual_sunset/dual_sunset_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "fda07cf3a64c"
+  },
+  {
+   "path": "dual/dual_two_shot/dual_two_shot_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "376f6830b823"
+  },
+  {
+   "path": "dual/dual_two_shot/dual_two_shot_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "007d1bf98a9d"
+  },
+  {
+   "path": "dual/dual_window/dual_window_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "b6d6f2cbcd7e"
+  },
+  {
+   "path": "dual/dual_window/dual_window_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "2edd8633803d"
+  },
+  {
+   "path": "dual/dual_yes_but/dual_yes_but_1.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "e1fbbc741885"
+  },
+  {
+   "path": "dual/dual_yes_but/dual_yes_but_2.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "ebc271a62b6c"
+  },
+  {
    "path": "effects/effects_1.jpg",
    "w": 576,
    "h": 1024,
