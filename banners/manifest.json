@@ -1,9 +1,29 @@
 {
- "version": 1,
+ "version": 2,
  "home": {
   "path": "home_banner.mp4",
   "w": 1080,
   "h": 912,
   "hash": "1c7d0c860cc7"
- }
+ },
+ "daily": [
+  {
+   "path": "home_banner.mp4",
+   "w": 1080,
+   "h": 912,
+   "hash": "1c7d0c860cc7"
+  },
+  {
+   "path": "home_banner_2.mp4",
+   "w": 1080,
+   "h": 912,
+   "hash": "dfb639946543"
+  },
+  {
+   "path": "home_banner_3.mp4",
+   "w": 1080,
+   "h": 912,
+   "hash": "60a838f206ab"
+  }
+ ]
 }
