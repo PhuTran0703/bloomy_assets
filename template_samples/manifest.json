@@ -1745,13 +1745,13 @@
    "path": "diary/diary_checker_pair/diary_checker_pair_1.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "a36348e3b784"
+   "hash": "76d6361f912f"
   },
   {
    "path": "diary/diary_checker_pair/diary_checker_pair_2.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "7a4ac188ef06"
+   "hash": "9ad57d9f72c9"
   },
   {
    "path": "diary/diary_cow_mood/diary_cow_mood_1.jpg",
@@ -1769,7 +1769,7 @@
    "path": "diary/diary_dear_me/diary_dear_me_1.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "210f9eb2e4fc"
+   "hash": "9413d12dbc43"
   },
   {
    "path": "diary/diary_dear_me/diary_dear_me_2.jpg",
@@ -1799,25 +1799,25 @@
    "path": "diary/diary_heart_doodles/diary_heart_doodles_1.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "28bf0e0fdca2"
+   "hash": "254eb3d422e2"
   },
   {
    "path": "diary/diary_little_things/diary_little_things_1.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "4504f73aedeb"
+   "hash": "5b1af8f28e40"
   },
   {
    "path": "diary/diary_little_things/diary_little_things_2.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "2e9e14cb3b99"
+   "hash": "384fc0fc5061"
   },
   {
    "path": "diary/diary_mirror_stars/diary_mirror_stars_1.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "5764d18d4382"
+   "hash": "add08fb80e47"
   },
   {
    "path": "diary/diary_mono_sleepy/diary_mono_sleepy_1.jpg",
@@ -1853,7 +1853,7 @@
    "path": "diary/diary_question/diary_question_1.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "27e597f34a7a"
+   "hash": "929a521a4630"
   },
   {
    "path": "diary/diary_shine/diary_shine_1.jpg",
@@ -2976,6 +2976,186 @@
    "w": 576,
    "h": 1024,
    "hash": "05c0359da1db"
+  },
+  {
+   "path": "golden_glow/golden_glow_01.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "69856aa1c656"
+  },
+  {
+   "path": "golden_glow/golden_glow_02.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "01a177c9b3a9"
+  },
+  {
+   "path": "golden_glow/golden_glow_03.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "20c91bdbdfdf"
+  },
+  {
+   "path": "golden_glow/golden_glow_04.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "3e43dc8b16b0"
+  },
+  {
+   "path": "golden_glow/golden_glow_05.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "fbe868244e90"
+  },
+  {
+   "path": "golden_glow/golden_glow_06.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "bcfd709781d3"
+  },
+  {
+   "path": "golden_glow/golden_glow_07.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "e639c4466050"
+  },
+  {
+   "path": "golden_glow/golden_glow_08.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "ce1484cc0b25"
+  },
+  {
+   "path": "golden_glow/golden_glow_09.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "288ec7ec5c06"
+  },
+  {
+   "path": "golden_glow/golden_glow_10.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "54a3b26aeefa"
+  },
+  {
+   "path": "golden_glow/golden_glow_11.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "76de6a51f314"
+  },
+  {
+   "path": "golden_glow/golden_glow_12.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "787aad3cc805"
+  },
+  {
+   "path": "golden_glow/golden_glow_13.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "152e04a8a9c3"
+  },
+  {
+   "path": "golden_glow/golden_glow_14.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "4a176d6af437"
+  },
+  {
+   "path": "golden_glow/golden_glow_15.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "0121c330b465"
+  },
+  {
+   "path": "golden_glow/golden_glow_16.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "ebf7760d1938"
+  },
+  {
+   "path": "golden_glow/golden_glow_17.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "f4b551c3f274"
+  },
+  {
+   "path": "golden_glow/golden_glow_18.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "01f4cb7e8d2f"
+  },
+  {
+   "path": "golden_glow/golden_glow_19.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "d926f8da0136"
+  },
+  {
+   "path": "golden_glow/golden_glow_20.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "7b3eb33e1381"
+  },
+  {
+   "path": "golden_glow/golden_glow_21.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "0f4e254da3d1"
+  },
+  {
+   "path": "golden_glow/golden_glow_22.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "8e90e311da39"
+  },
+  {
+   "path": "golden_glow/golden_glow_23.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "b1f4cc53de9c"
+  },
+  {
+   "path": "golden_glow/golden_glow_24.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "149725b49510"
+  },
+  {
+   "path": "golden_glow/golden_glow_25.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "b95a484bfa66"
+  },
+  {
+   "path": "golden_glow/golden_glow_26.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "7419534d406f"
+  },
+  {
+   "path": "golden_glow/golden_glow_27.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "1029479f33e8"
+  },
+  {
+   "path": "golden_glow/golden_glow_28.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "62c9c3b5c8f3"
+  },
+  {
+   "path": "golden_glow/golden_glow_29.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "6bcedaf80161"
+  },
+  {
+   "path": "golden_glow/golden_glow_30.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "54e20628da93"
   },
   {
    "path": "graduation/graduation_1.jpg",
