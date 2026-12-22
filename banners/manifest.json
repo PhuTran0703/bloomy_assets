@@ -3,51 +3,51 @@
  "home": {
   "path": "home_banner.mp4",
   "w": 1080,
-  "h": 912,
-  "hash": "9dffa405d3af"
+  "h": 852,
+  "hash": "e1ebd95dda1c"
  },
  "daily": [
   {
    "path": "home_banner.mp4",
    "w": 1080,
-   "h": 912,
-   "hash": "9dffa405d3af"
+   "h": 852,
+   "hash": "e1ebd95dda1c"
   },
   {
    "path": "home_banner_2.mp4",
    "w": 1080,
-   "h": 912,
-   "hash": "b555c29283a3"
+   "h": 852,
+   "hash": "8b4a14e4f160"
   },
   {
    "path": "home_banner_3.mp4",
    "w": 1080,
-   "h": 912,
-   "hash": "ddaee77c31c4"
+   "h": 852,
+   "hash": "09b33b83e9ba"
   },
   {
    "path": "home_banner_4.mp4",
    "w": 1080,
-   "h": 912,
-   "hash": "3afabdca4e98"
+   "h": 852,
+   "hash": "44834a19d065"
   },
   {
    "path": "home_banner_5.mp4",
    "w": 1080,
-   "h": 912,
-   "hash": "a0b7ff42dc24"
+   "h": 852,
+   "hash": "9294bf1cfdcf"
   },
   {
    "path": "home_banner_6.mp4",
    "w": 1080,
-   "h": 912,
-   "hash": "2314a9f4ffe5"
+   "h": 852,
+   "hash": "0f6e8b59b6ab"
   },
   {
    "path": "home_banner_7.mp4",
    "w": 1080,
-   "h": 912,
-   "hash": "d9eb35541371"
+   "h": 852,
+   "hash": "deb34794df4a"
   }
  ]
 }
