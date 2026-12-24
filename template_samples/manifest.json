@@ -473,25 +473,25 @@
    "path": "booth/nine_mood/booth_nine_mood_1.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "c0e7ec7d3643"
+   "hash": "dc9d901cc504"
   },
   {
    "path": "booth/nine_mood/booth_nine_mood_2.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "0265bf54ab56"
+   "hash": "1ce82c92e1d6"
   },
   {
    "path": "booth/nine_mood/booth_nine_mood_3.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "f855ad86c5e9"
+   "hash": "7ab1caa3a177"
   },
   {
    "path": "booth/nine_mood/booth_nine_mood_4.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "554d5678a922"
+   "hash": "f96c163b2483"
   },
   {
    "path": "booth/pastel_stripe/booth_pastel_stripe_1.jpg",
@@ -887,7 +887,7 @@
    "path": "christmas/christmas_6.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "bc86ddbeee63"
+   "hash": "a24b2fed7863"
   },
   {
    "path": "christmas/christmas_7.jpg",
@@ -953,7 +953,7 @@
    "path": "city/city_8.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "ab20d4c127f6"
+   "hash": "875133a84463"
   },
   {
    "path": "city/city_9.jpg",
@@ -1055,7 +1055,7 @@
    "path": "creative/creative_7.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "1f334cee2473"
+   "hash": "cdcfff29bee6"
   },
   {
    "path": "creative/creative_8.jpg",
@@ -2040,6 +2040,24 @@
    "w": 576,
    "h": 1024,
    "hash": "feb306cc9e87"
+  },
+  {
+   "path": "digital/digital_22.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "0e6c44d1f413"
+  },
+  {
+   "path": "digital/digital_23.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "83ca429aef3c"
+  },
+  {
+   "path": "digital/digital_24.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "68f5d9cc7f1d"
   },
   {
    "path": "double/double_blue_mood/double_blue_mood_1.jpg",
@@ -3281,7 +3299,7 @@
    "path": "ig/ig_10.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "cfffa7c677f7"
+   "hash": "fd2f20e27728"
   },
   {
    "path": "ig/ig_11.jpg",
@@ -3665,7 +3683,7 @@
    "path": "outdoor/outdoor_7.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "749fb6b91707"
+   "hash": "41279e888990"
   },
   {
    "path": "outdoor/outdoor_8.jpg",
@@ -4014,6 +4032,60 @@
    "w": 576,
    "h": 1024,
    "hash": "7c36b9c3c867"
+  },
+  {
+   "path": "polaroid/polaroid_16.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "b9de350be4aa"
+  },
+  {
+   "path": "polaroid/polaroid_17.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "a8e8b60b239f"
+  },
+  {
+   "path": "polaroid/polaroid_18.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "9c9e9ade3ef4"
+  },
+  {
+   "path": "polaroid/polaroid_19.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "7ef4c95cf103"
+  },
+  {
+   "path": "polaroid/polaroid_20.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "a97c6ecae267"
+  },
+  {
+   "path": "polaroid/polaroid_21.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "b5aece7abfdd"
+  },
+  {
+   "path": "polaroid/polaroid_22.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "71b59bc5cc7e"
+  },
+  {
+   "path": "polaroid/polaroid_23.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "b7f06fe9ace7"
+  },
+  {
+   "path": "polaroid/polaroid_24.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "d6fb4859511c"
   },
   {
    "path": "portrait/portrait_1.jpg",
@@ -4643,7 +4715,7 @@
    "path": "strip/strip_20.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "1f5415def8a5"
+   "hash": "94ccc8e2d344"
   },
   {
    "path": "strip/strip_21.jpg",
@@ -4973,7 +5045,7 @@
    "path": "strip/strip_70.jpg",
    "w": 576,
    "h": 1024,
-   "hash": "97559dd20352"
+   "hash": "4e96694695ee"
   },
   {
    "path": "strip/strip_71.jpg",
