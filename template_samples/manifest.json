@@ -1916,10 +1916,58 @@
    "hash": "80fa9f3acc6e"
   },
   {
-   "path": "digital/digital_1.jpg",
+   "path": "digital/digital_01.jpg",
    "w": 576,
    "h": 1024,
    "hash": "725b5adf22b1"
+  },
+  {
+   "path": "digital/digital_02.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "b1e640b638c3"
+  },
+  {
+   "path": "digital/digital_03.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "6a2602cbce1a"
+  },
+  {
+   "path": "digital/digital_04.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "acc2a2bdea05"
+  },
+  {
+   "path": "digital/digital_05.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "d054510989b6"
+  },
+  {
+   "path": "digital/digital_06.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "36ac0185a12f"
+  },
+  {
+   "path": "digital/digital_07.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "9c10ebb0b98e"
+  },
+  {
+   "path": "digital/digital_08.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "b797707491fc"
+  },
+  {
+   "path": "digital/digital_09.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "28df0c106c87"
   },
   {
    "path": "digital/digital_10.jpg",
@@ -1982,12 +2030,6 @@
    "hash": "ee2e98691bd3"
   },
   {
-   "path": "digital/digital_2.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "b1e640b638c3"
-  },
-  {
    "path": "digital/digital_20.jpg",
    "w": 576,
    "h": 1024,
@@ -1998,48 +2040,6 @@
    "w": 576,
    "h": 1024,
    "hash": "feb306cc9e87"
-  },
-  {
-   "path": "digital/digital_3.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "6a2602cbce1a"
-  },
-  {
-   "path": "digital/digital_4.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "acc2a2bdea05"
-  },
-  {
-   "path": "digital/digital_5.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "d054510989b6"
-  },
-  {
-   "path": "digital/digital_6.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "36ac0185a12f"
-  },
-  {
-   "path": "digital/digital_7.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "9c10ebb0b98e"
-  },
-  {
-   "path": "digital/digital_8.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "b797707491fc"
-  },
-  {
-   "path": "digital/digital_9.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "28df0c106c87"
   },
   {
    "path": "double/double_blue_mood/double_blue_mood_1.jpg",
@@ -3926,10 +3926,58 @@
    "hash": "a21f36e494c9"
   },
   {
-   "path": "polaroid/polaroid_1.jpg",
+   "path": "polaroid/polaroid_01.jpg",
    "w": 576,
    "h": 1024,
    "hash": "701b5cce3774"
+  },
+  {
+   "path": "polaroid/polaroid_02.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "3e8cc23aee5e"
+  },
+  {
+   "path": "polaroid/polaroid_03.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "e0b5e02f6701"
+  },
+  {
+   "path": "polaroid/polaroid_04.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "8fe4f1540225"
+  },
+  {
+   "path": "polaroid/polaroid_05.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "979570d34480"
+  },
+  {
+   "path": "polaroid/polaroid_06.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "75aa277fcebc"
+  },
+  {
+   "path": "polaroid/polaroid_07.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "586e8d593750"
+  },
+  {
+   "path": "polaroid/polaroid_08.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "3bd508c0355a"
+  },
+  {
+   "path": "polaroid/polaroid_09.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "d2bb37187212"
   },
   {
    "path": "polaroid/polaroid_10.jpg",
@@ -3966,54 +4014,6 @@
    "w": 576,
    "h": 1024,
    "hash": "7c36b9c3c867"
-  },
-  {
-   "path": "polaroid/polaroid_2.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "3e8cc23aee5e"
-  },
-  {
-   "path": "polaroid/polaroid_3.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "e0b5e02f6701"
-  },
-  {
-   "path": "polaroid/polaroid_4.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "8fe4f1540225"
-  },
-  {
-   "path": "polaroid/polaroid_5.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "979570d34480"
-  },
-  {
-   "path": "polaroid/polaroid_6.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "75aa277fcebc"
-  },
-  {
-   "path": "polaroid/polaroid_7.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "586e8d593750"
-  },
-  {
-   "path": "polaroid/polaroid_8.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "3bd508c0355a"
-  },
-  {
-   "path": "polaroid/polaroid_9.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "d2bb37187212"
   },
   {
    "path": "portrait/portrait_1.jpg",
@@ -4130,10 +4130,58 @@
    "hash": "4c2e5324b462"
   },
   {
-   "path": "selfie/selfie_1.jpg",
+   "path": "selfie/selfie_01.jpg",
    "w": 576,
    "h": 1024,
    "hash": "3dd554977f03"
+  },
+  {
+   "path": "selfie/selfie_02.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "c600332e7f65"
+  },
+  {
+   "path": "selfie/selfie_03.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "a1f09368adcd"
+  },
+  {
+   "path": "selfie/selfie_04.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "c085915ca345"
+  },
+  {
+   "path": "selfie/selfie_05.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "1e7a877524a1"
+  },
+  {
+   "path": "selfie/selfie_06.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "6f7af1189b67"
+  },
+  {
+   "path": "selfie/selfie_07.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "faaf4cb0a5d0"
+  },
+  {
+   "path": "selfie/selfie_08.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "bb86753acd1b"
+  },
+  {
+   "path": "selfie/selfie_09.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "bc81fe0dcfa1"
   },
   {
    "path": "selfie/selfie_10.jpg",
@@ -4196,12 +4244,6 @@
    "hash": "eb58b9fbb27b"
   },
   {
-   "path": "selfie/selfie_2.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "c600332e7f65"
-  },
-  {
    "path": "selfie/selfie_20.jpg",
    "w": 576,
    "h": 1024,
@@ -4230,48 +4272,6 @@
    "w": 576,
    "h": 1024,
    "hash": "7f2d41c4c525"
-  },
-  {
-   "path": "selfie/selfie_3.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "a1f09368adcd"
-  },
-  {
-   "path": "selfie/selfie_4.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "c085915ca345"
-  },
-  {
-   "path": "selfie/selfie_5.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "1e7a877524a1"
-  },
-  {
-   "path": "selfie/selfie_6.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "6f7af1189b67"
-  },
-  {
-   "path": "selfie/selfie_7.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "faaf4cb0a5d0"
-  },
-  {
-   "path": "selfie/selfie_8.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "bb86753acd1b"
-  },
-  {
-   "path": "selfie/selfie_9.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "bc81fe0dcfa1"
   },
   {
    "path": "story/story_autumn/story_autumn_1.jpg",
@@ -5366,10 +5366,58 @@
    "hash": "f3719b3388c4"
   },
   {
-   "path": "y2k/y2k_1.jpg",
+   "path": "y2k/y2k_01.jpg",
    "w": 576,
    "h": 1024,
    "hash": "626abb0fa35a"
+  },
+  {
+   "path": "y2k/y2k_02.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "18a9594255cf"
+  },
+  {
+   "path": "y2k/y2k_03.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "ca7f089d9f6b"
+  },
+  {
+   "path": "y2k/y2k_04.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "4401fb2f5135"
+  },
+  {
+   "path": "y2k/y2k_05.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "60ed1a36e35b"
+  },
+  {
+   "path": "y2k/y2k_06.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "31cf6bb8b14f"
+  },
+  {
+   "path": "y2k/y2k_07.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "dbd0b20473cf"
+  },
+  {
+   "path": "y2k/y2k_08.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "00caffbb4997"
+  },
+  {
+   "path": "y2k/y2k_09.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "63f43b30533c"
   },
   {
    "path": "y2k/y2k_10.jpg",
@@ -5432,12 +5480,6 @@
    "hash": "b0fbf495116a"
   },
   {
-   "path": "y2k/y2k_2.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "18a9594255cf"
-  },
-  {
    "path": "y2k/y2k_20.jpg",
    "w": 576,
    "h": 1024,
@@ -5466,48 +5508,6 @@
    "w": 576,
    "h": 1024,
    "hash": "ba94bbf92208"
-  },
-  {
-   "path": "y2k/y2k_3.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "ca7f089d9f6b"
-  },
-  {
-   "path": "y2k/y2k_4.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "4401fb2f5135"
-  },
-  {
-   "path": "y2k/y2k_5.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "60ed1a36e35b"
-  },
-  {
-   "path": "y2k/y2k_6.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "31cf6bb8b14f"
-  },
-  {
-   "path": "y2k/y2k_7.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "dbd0b20473cf"
-  },
-  {
-   "path": "y2k/y2k_8.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "00caffbb4997"
-  },
-  {
-   "path": "y2k/y2k_9.jpg",
-   "w": 576,
-   "h": 1024,
-   "hash": "63f43b30533c"
   }
  ]
 }
