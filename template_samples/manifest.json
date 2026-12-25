@@ -272,6 +272,18 @@
    "hash": "632edbf1c1ef"
   },
   {
+   "path": "booth/booth_faces/booth_booth_faces_5.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "ada7734053df"
+  },
+  {
+   "path": "booth/booth_faces/booth_booth_faces_6.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "f9841d056c22"
+  },
+  {
    "path": "booth/bw_daily/booth_bw_daily_1.jpg",
    "w": 576,
    "h": 1024,
@@ -294,6 +306,30 @@
    "w": 576,
    "h": 1024,
    "hash": "e2409da0021b"
+  },
+  {
+   "path": "booth/bw_daily/booth_bw_daily_5.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "4844345d61d2"
+  },
+  {
+   "path": "booth/bw_daily/booth_bw_daily_6.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "194fc10c703c"
+  },
+  {
+   "path": "booth/bw_daily/booth_bw_daily_7.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "63dda2cadde3"
+  },
+  {
+   "path": "booth/bw_daily/booth_bw_daily_8.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "08154dc4527e"
   },
   {
    "path": "booth/christmas_booth/booth_christmas_booth_1.jpg",
@@ -422,6 +458,18 @@
    "hash": "b6a796ca0f39"
   },
   {
+   "path": "booth/grid6_party_night/grid6_party_night_5.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "3b4395401779"
+  },
+  {
+   "path": "booth/grid6_party_night/grid6_party_night_6.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "eb0348605acb"
+  },
+  {
    "path": "booth/leopard_grid/booth_leopard_grid_1.jpg",
    "w": 576,
    "h": 1024,
@@ -492,6 +540,36 @@
    "w": 576,
    "h": 1024,
    "hash": "f96c163b2483"
+  },
+  {
+   "path": "booth/nine_mood/booth_nine_mood_5.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "7b4cfb89fcbf"
+  },
+  {
+   "path": "booth/nine_mood/booth_nine_mood_6.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "cb0a761eb823"
+  },
+  {
+   "path": "booth/nine_mood/booth_nine_mood_7.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "eea0151070ab"
+  },
+  {
+   "path": "booth/nine_mood/booth_nine_mood_8.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "e85c37326f0c"
+  },
+  {
+   "path": "booth/nine_mood/booth_nine_mood_9.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "1163f347a26f"
   },
   {
    "path": "booth/pastel_stripe/booth_pastel_stripe_1.jpg",
@@ -1158,6 +1236,18 @@
    "w": 576,
    "h": 1024,
    "hash": "c4672385747a"
+  },
+  {
+   "path": "custom/custom_girlsday/custom_girlsday_5.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "8acd088dadef"
+  },
+  {
+   "path": "custom/custom_girlsday/custom_girlsday_6.jpg",
+   "w": 576,
+   "h": 1024,
+   "hash": "4c48450104e0"
   },
   {
    "path": "custom/custom_golden_hour/custom_golden_hour_1.jpg",
